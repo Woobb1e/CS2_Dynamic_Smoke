@@ -9,7 +9,7 @@ public Plugin myinfo =
     name        = "New CS:S v34 Smoke ",
     author      = "Woobbie",
     description = "",
-    version     = "1.1.3",
+    version     = "1.1.4",
     url         = ""
 };
 
