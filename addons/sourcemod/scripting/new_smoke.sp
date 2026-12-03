@@ -6,11 +6,11 @@
 
 public Plugin myinfo =
 {
-    name        = "New CS:S v34 Smoke ",
-    author      = "Woobbie",
-    description = "",
+    name        = "[CS:S v34] CS2 Dynamic Smoke",
+    author      = "Woobbie x @kam.moh",
+    description = "Simulates CS2 smoke behavior by dispersing and regenerating smoke on HE grenade explosions",
     version     = "1.1.4",
-    url         = ""
+    url         = "https://github.com/Woobb1e/CS2_Smoke"
 };
 
 #define TAG "[SMR-HE]"
