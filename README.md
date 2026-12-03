@@ -4,7 +4,6 @@
 | Requirement | Version |
 | :--- | :--- |
 | SourceMod | `1.11+` |
-| Server Build | `4100` Or `4044`
 
 ---
 
