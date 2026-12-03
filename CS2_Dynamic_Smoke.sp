@@ -42,7 +42,7 @@ public void OnPluginStart()
     gCvarFindDistance  = CreateConVar("smr_find_distance", "220.0", "Search distance used to match env_particlesmokegrenade", FCVAR_NOTIFY, true, 1.0, true, 1000.0);
     gCvarDebug         = CreateConVar("smr_debug", "0", "Debug logs", FCVAR_NOTIFY, true, 0.0, true, 1.0);
 
-    AutoExecConfig(true, "new_smoke_controll");
+    AutoExecConfig(true, "CS2_Dynamic_Smoke");
 
     HookEvent("smokegrenade_detonate", Event_SmokeDetonate, EventHookMode_Post);
     HookEvent("hegrenade_detonate", Event_HEDetonate, EventHookMode_Post);
