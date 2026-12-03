@@ -33,14 +33,14 @@ bool  gSmokeDone[MAX_TRACKED_SMOKES];
 
 public void OnPluginStart()
 {
-    gCvarEnabled       = CreateConVar("smr_enabled", "1", "Enable plugin", FCVAR_NOTIFY, true, 0.0, true, 1.0);
-    gCvarRadius        = CreateConVar("smr_radius", "260.0", "Radius around HE to affect smoke", FCVAR_NOTIFY, true, 1.0, true, 4096.0);
-    gCvarSmokeLife     = CreateConVar("smr_smoke_life", "18.0", "Expected total smoke lifetime in seconds", FCVAR_NOTIFY, true, 1.0, true, 60.0);
-    gCvarMinRemaining  = CreateConVar("smr_min_remaining", "1.0", "Minimum remaining life for respawned smoke", FCVAR_NOTIFY, true, 0.1, true, 10.0);
-    gCvarRespawnDelay  = CreateConVar("smr_respawn_delay", "1.3", "Delay between first smoke removal and second smoke appearance", FCVAR_NOTIFY, true, 0.0, true, 10.0);
-    gCvarRegisterDelay = CreateConVar("smr_register_delay", "0.20", "Delay before scanning smoke entity after smoke detonate", FCVAR_NOTIFY, true, 0.01, true, 2.0);
-    gCvarFindDistance  = CreateConVar("smr_find_distance", "220.0", "Search distance used to match env_particlesmokegrenade", FCVAR_NOTIFY, true, 1.0, true, 1000.0);
-    gCvarDebug         = CreateConVar("smr_debug", "0", "Debug logs", FCVAR_NOTIFY, true, 0.0, true, 1.0);
+    gCvarEnabled       = CreateConVar("sm_cs2smoke_enabled", "1", "Enable or disable the plugin", FCVAR_NOTIFY, true, 0.0, true, 1.0);
+    gCvarRadius        = CreateConVar("sm_cs2smoke_radius", "260.0", "Blast radius around the HE grenade that clears smoke", FCVAR_NOTIFY, true, 1.0, true, 4096.0);
+    gCvarSmokeLife     = CreateConVar("sm_cs2smoke_smoke_life", "18.0", "Expected total smoke lifetime in seconds", FCVAR_NOTIFY, true, 1.0, true, 60.0);
+    gCvarMinRemaining  = CreateConVar("sm_cs2smoke_min_remaining", "1.0", "Minimum remaining life (in seconds) for respawned smoke", FCVAR_NOTIFY, true, 0.1, true, 10.0);
+    gCvarRespawnDelay  = CreateConVar("sm_cs2smoke_respawn_delay", "1.3", "Delay between first smoke removal and second smoke appearance", FCVAR_NOTIFY, true, 0.0, true, 10.0);
+    gCvarRegisterDelay = CreateConVar("sm_cs2smoke_register_delay", "0.20", "Delay before scanning smoke entity after smoke detonate", FCVAR_NOTIFY, true, 0.01, true, 2.0);
+    gCvarFindDistance  = CreateConVar("sm_cs2smoke_find_distance", "220.0", "Search distance used to match env_particlesmokegrenade", FCVAR_NOTIFY, true, 1.0, true, 1000.0);
+    gCvarDebug         = CreateConVar("sm_cs2smoke_debug", "0", "Enable or disable debug logs", FCVAR_NOTIFY, true, 0.0, true, 1.0);
 
     AutoExecConfig(true, "CS2_Dynamic_Smoke");
 
