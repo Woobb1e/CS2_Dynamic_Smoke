@@ -9,7 +9,7 @@ public Plugin myinfo =
     name        = "[CS:S v34] CS2 Dynamic Smoke",
     author      = "Woobbie x @kam.moh",
     description = "Simulates CS2 smoke behavior by dispersing and regenerating smoke on HE grenade explosions",
-    version     = "1.1.4",
+    version     = "1.1.5",
     url         = "https://github.com/Woobb1e/CS2_Smoke"
 };
 
